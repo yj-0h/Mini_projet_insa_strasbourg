@@ -13,11 +13,3 @@
 4. win rule 
 
 '''
-class Piece:
-  def __init__(self, couleur, forme, sommet, hauteur): #__init__ always runs 
-    self.couleur = couleur 
-    self.forme = forme
-    self.sommet = sommet
-    self.hauteur = hauteur
-  def position(self, new_position): #only runs when the function is called
-    self.new_position = new_position 
